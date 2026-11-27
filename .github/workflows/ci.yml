@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
@@ -26,10 +28,16 @@ jobs:
 
       # What Slack would get for each release this PR adds — visible in the log.
       - name: Slack preview of added releases
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          for f in $(git diff --name-only --diff-filter=A origin/${{ github.base_ref }}...HEAD -- 'releases/*.json'); do
+          set -euo pipefail
+          paths=$(mktemp)
+          trap 'rm -f "$paths"' EXIT
+          git diff --name-only --diff-filter=A -z "$BASE_SHA" HEAD -- 'releases/*.json' > "$paths"
+          while IFS= read -r -d '' f; do
             id=$(basename "$f" .json)
             echo "::group::Slack payload for $id"
             node scripts/post-slack.mjs "$id" --dry-run
             echo "::endgroup::"
-          done
+          done < "$paths"
