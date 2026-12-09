@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.10",
+  "date": "2026-11-10",
+  "title": "Translate DITA maps, Markdown and YAML in Playground",
+  "summary": "Playground translates whole DITA maps, Markdown and YAML, and workflows can start from an Assets folder.",
+  "tags": [
+    "playground",
+    "dita",
+    "markdown",
+    "yaml",
+    "cosmos",
+    "folder-triggers",
+    "pdf",
+    "translate-video"
+  ],
+  "backfill": true,
+  "highlights": ["dita", "text-formats", "triggers"],
+  "sections": [
+    {
+      "id": "dita",
+      "area": "playground",
+      "kind": "added",
+      "title": "DITA maps in Playground",
+      "note": "Translate a whole DITA map in one go.",
+      "items": [
+        {
+          "body": "Upload a DITA map as a ZIP, from your computer or Assets"
+        },
+        {
+          "body": "See one price for every file and language before you start"
+        },
+        {
+          "body": "Browse the map's files and edit each topic in the editor"
+        },
+        {
+          "body": "Download each language as a ZIP"
+        }
+      ]
+    },
+    {
+      "id": "text-formats",
+      "area": "playground",
+      "kind": "added",
+      "title": "Markdown, YAML and more file types",
+      "note": "For developer and localization files.",
+      "items": [
+        {
+          "body": "Translate Markdown and YAML files, front matter included"
+        },
+        {
+          "body": "Markdown and HTML results open in a rendered preview"
+        },
+        {
+          "body": "Also accepted: ARB, TSV, MJML, Tableau and WorldServer packages"
+        },
+        {
+          "body": "JSON and YAML keep keys, links and IDs untranslated"
+        }
+      ]
+    },
+    {
+      "id": "triggers",
+      "area": "cosmos",
+      "kind": "added",
+      "title": "Start workflows from Assets folders",
+      "note": "Watch an Assets folder and run a workflow on each new file.",
+      "items": [
+        {
+          "body": "Start a workflow when a file lands in an Assets folder"
+        },
+        {
+          "body": "Assets shows which folders start a workflow"
+        },
+        {
+          "body": "An edited version of a watched file starts a new run"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        {
+          "body": "PDF translation: paragraphs stay whole, and table text fits its cell"
+        },
+        {
+          "body": "Playground: compare each translated picture with its original"
+        },
+        {
+          "body": "Translate Video: speakers without a usable voice are flagged before you're charged"
+        },
+        {
+          "body": "Cosmos: an unanswered approval ends after 14 days, and the run is refunded"
+        }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        {
+          "body": "XLIFF files with empty targets no longer shift later translations"
+        },
+        {
+          "body": "Playground: Retry prices include the pictures translated again"
+        },
+        {
+          "body": "Playground: documents no longer fail while waiting in a busy queue"
+        },
+        {
+          "body": "Translate Video: transcribing the same video twice at once no longer fails"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.26",
+  "date": "2026-11-26",
+  "title": "Sign in to the plugins from your browser",
+  "summary": "Sign in with Universe for the design and Office plugins, new Figma, Photoshop, Illustrator and InDesign versions, and API key limits.",
+  "tags": [
+    "plugins",
+    "sign-in",
+    "figma",
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "office-add-in",
+    "translate-photo",
+    "api-keys"
+  ],
+  "backfill": true,
+  "highlights": ["plugin-sign-in", "plugin-updates"],
+  "sections": [
+    {
+      "id": "plugin-sign-in",
+      "area": "integrations",
+      "kind": "added",
+      "title": "Sign in with Universe",
+      "note": "Plugins now sign in through Universe in your browser.",
+      "items": [
+        {
+          "body": "Figma, Photoshop, Illustrator, InDesign, Word and PowerPoint: choose **Sign in with Universe**"
+        },
+        { "body": "Approve the sign-in in Universe, then carry on in the plugin" },
+        { "body": "Signing in with an email code still works" },
+        { "body": "Plugins say when your session has expired" }
+      ]
+    },
+    {
+      "id": "plugin-updates",
+      "area": "integrations",
+      "kind": "changed",
+      "title": "New plugin versions",
+      "note": "Figma 1.1.0, Photoshop 1.0.3, and Illustrator and InDesign 1.0.3.",
+      "items": [
+        { "body": "**Get updates** brings in edits made to this translation in Universe" },
+        { "body": "Assign reviewers from the **Review** tab in every plugin" },
+        { "body": "Illustrator and InDesign: Arabic and Hebrew copies are written right to left" },
+        { "body": "InDesign: tables and threaded stories are translated" },
+        { "body": "Photoshop: see the price before translating selected layers" }
+      ]
+    },
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        { "body": "Translate Photo: open a plugin translation's file in Figma, Canva or Office" },
+        { "body": "Plugin processes: the QE report is now inside the **Quality** dialog" },
+        { "body": "API keys: each key shows its limit, and refused calls name the limit" },
+        { "body": "After an email-code sign-in you return to the page you opened" }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        { "body": "Translate Photo: translations reused from memory list their segments" },
+        {
+          "body": "Translate Photo: multi-line text splits correctly in Chinese, Japanese and Thai"
+        },
+        { "body": "Translate Photo: segment edits are no longer undone by later saves" },
+        { "body": "Translate Video: speakers in a newly added language get their voices" },
+        { "body": "Translation Memory: formatted entries show as text, not markup" }
+      ]
+    }
+  ]
+}

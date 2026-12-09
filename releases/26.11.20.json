@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.20",
+  "date": "2026-11-20",
+  "title": "Term base imports keep more detail from other tools",
+  "summary": "TBX files from other tools keep each term's status, definition, context and domain, and code inside text stays untouched when translated.",
+  "tags": ["translation-memory", "term-base", "tbx", "translation"],
+  "backfill": true,
+  "highlights": ["term-bases"],
+  "sections": [
+    {
+      "id": "term-bases",
+      "area": "translation-memory",
+      "kind": "changed",
+      "title": "TBX imports from other tools",
+      "note": "Term bases exported from other terminology tools arrive with their details intact.",
+      "items": [
+        { "body": "Imported terms keep their status, definition and usage context" },
+        {
+          "body": "Deprecated or forbidden terms import as forbidden, preferred terms as preferred"
+        },
+        { "body": "Subject fields and categories fill in each term's domain" }
+      ]
+    },
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        { "body": "Translation Memory: code and data embedded in text are kept exactly as written" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.27",
+  "date": "2026-11-27",
+  "title": "Image Translator edits stay where you put them",
+  "summary": "Image Translator edits change only what you mark and keep the original fonts, plus Word add-in and Translate Video fixes.",
+  "tags": [
+    "translate-photo",
+    "image-translator",
+    "image-creator",
+    "cosmos",
+    "office-add-in",
+    "translate-video",
+    "translation-memory",
+    "onedrive"
+  ],
+  "backfill": true,
+  "highlights": ["image-translator"],
+  "sections": [
+    {
+      "id": "image-translator",
+      "area": "translate-photo",
+      "kind": "changed",
+      "title": "Sharper Image Translator edits",
+      "note": "Edits change only what you mark, keep the original lettering and charge once.",
+      "items": [
+        { "body": "**Area Select** changes only the area you select" },
+        { "body": "Point annotations edit the translated image and keep earlier edits and size" },
+        { "body": "Translations keep the source typeface, weight, case and effects" },
+        { "body": "Each **Apply** translates and charges once" },
+        { "body": "The last finished result stays on screen while a re-run works" }
+      ]
+    },
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        { "body": "Image Creator: an **Annotate** button, and edits land on the points you mark" },
+        { "body": "Translate Photo: a refused action keeps your work and says why" },
+        { "body": "Cosmos: long run names fit the runs table and show in full on hover" }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        {
+          "body": "Word add-in: line breaks, tabs and pictures are kept, and text is always found"
+        },
+        {
+          "body": "Translate Video: a card without audio in the target language no longer stops the export"
+        },
+        {
+          "body": "Translate Video: very long lines get their speech generated instead of failing"
+        },
+        {
+          "body": "Translation Memory: **Sync to TM** sends every translated row to a Phrase memory"
+        },
+        { "body": "Connecting OneDrive no longer leaves the sign-in window waiting" }
+      ]
+    }
+  ]
+}

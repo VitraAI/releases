@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.23",
+  "date": "2026-11-23",
+  "title": "Translated text keeps its own line breaks",
+  "summary": "Translated text keeps its own line breaks, and invitations to an organization you already belong to close with a clear message.",
+  "tags": ["translate-photo", "organizations", "invitations"],
+  "backfill": true,
+  "sections": [
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        { "body": "Translate Photo: translated text keeps its own line breaks, no longer doubled" },
+        {
+          "body": "Invitations to an organization you already belong to close with a clear message"
+        }
+      ]
+    }
+  ]
+}
