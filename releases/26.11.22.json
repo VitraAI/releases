@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.22",
+  "date": "2026-11-22",
+  "title": "Video broadcasts send again",
+  "summary": "Hyper Personalization broadcasts with a video send again.",
+  "tags": ["hyperlocal", "broadcast"],
+  "backfill": true,
+  "sections": [
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [{ "body": "Hyper Personalization: broadcasts with a video no longer fail to send" }]
+    }
+  ]
+}

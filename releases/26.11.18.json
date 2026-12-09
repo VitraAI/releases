@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.18",
+  "date": "2026-11-18",
+  "title": "Document Translation gets its own section",
+  "summary": "Documents move to their own Document Translation section with human translation and revision, and Blog translates your WordPress pages.",
+  "tags": [
+    "document-translation",
+    "human-translation",
+    "blog",
+    "wordpress",
+    "translation-memory",
+    "translate-video",
+    "cosmos",
+    "quality"
+  ],
+  "backfill": true,
+  "highlights": ["document-translation", "human-translation", "wordpress"],
+  "sections": [
+    {
+      "id": "document-translation",
+      "area": "playground",
+      "kind": "changed",
+      "title": "Document Translation gets its own section",
+      "note": "Documents move out of Playground into their own section.",
+      "items": [
+        {
+          "body": "Word, PowerPoint, Excel, PDF and more now live in **Document Translation**",
+          "link": {
+            "label": "Open Document Translation",
+            "path": "/galaxy/document-translation"
+          }
+        },
+        {
+          "body": "Old Playground document links still work"
+        },
+        {
+          "body": "A stopped run keeps its translated part; resume and pay only for new words"
+        }
+      ]
+    },
+    {
+      "id": "human-translation",
+      "area": "playground",
+      "kind": "added",
+      "title": "Human translation and revision",
+      "note": "Run a document as human work, with no AI and no credits.",
+      "items": [
+        {
+          "body": "Choose **Human** for JSON, XML, XLIFF, HTML, Markdown and YAML files"
+        },
+        {
+          "body": "Translate from scratch, or import a translation to revise"
+        },
+        {
+          "body": "Assign a translator and a reviser; the editor shows each stage"
+        }
+      ]
+    },
+    {
+      "id": "wordpress",
+      "area": "blog",
+      "kind": "added",
+      "title": "Translate your WordPress site",
+      "note": "Translate the pages of a connected WordPress site.",
+      "items": [
+        {
+          "body": "Pages translate automatically when published or updated"
+        },
+        {
+          "body": "Translate existing pages in bulk, priced up front"
+        },
+        {
+          "body": "Review, edit and publish translations from **Translations**",
+          "link": {
+            "label": "Open Translations",
+            "path": "/galaxy/blog/translations"
+          }
+        },
+        {
+          "body": "Cosmos: publish a post to WordPress in the site's languages"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        {
+          "body": "Translation Memory: drag and drop files into every import window"
+        },
+        {
+          "body": "Quality: download a blank Human LQA sheet"
+        },
+        {
+          "body": "Translate Video: scroll the timeline while a video plays"
+        },
+        {
+          "body": "Cosmos: approval steps show who approved or rejected them"
+        }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        {
+          "body": "Translate Video: an export downloads only in the tab that started it"
+        },
+        {
+          "body": "Translate Video: a busy voice is retried instead of failing the dub"
+        },
+        {
+          "body": "Cosmos: running a workflow from Assets fills the Translate Video source"
+        },
+        {
+          "body": "Document Translation: a file that can't be translated shows why at once"
+        }
+      ]
+    }
+  ]
+}

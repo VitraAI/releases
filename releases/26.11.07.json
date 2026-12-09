@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.07",
+  "date": "2026-11-07",
+  "title": "Workflows start when a file lands in a folder",
+  "summary": "Cosmos workflows start from new files in Dropbox, OneDrive or SharePoint, save to any storage service and publish to social channels.",
+  "tags": [
+    "cosmos",
+    "workflows",
+    "folder-triggers",
+    "integrations",
+    "assets",
+    "credits",
+    "translate-video"
+  ],
+  "backfill": true,
+  "highlights": ["folder-triggers", "cosmos-steps"],
+  "sections": [
+    {
+      "id": "folder-triggers",
+      "area": "cosmos",
+      "kind": "added",
+      "title": "Folder triggers for workflows",
+      "note": "Watch a cloud folder, and each new file starts a run.",
+      "items": [
+        {
+          "body": "Watch a Dropbox, OneDrive or SharePoint folder from **How it starts**"
+        },
+        {
+          "body": "Choose file types, a daily run limit and how many run at once"
+        },
+        {
+          "body": "**Pause**, **Resume** or **Check now**, and see each file's activity"
+        },
+        {
+          "body": "Each run shows the file and folder that started it"
+        }
+      ]
+    },
+    {
+      "id": "cosmos-steps",
+      "area": "cosmos",
+      "kind": "added",
+      "title": "Save and publish from workflows",
+      "note": "Storage and publish steps for the services you already use.",
+      "items": [
+        {
+          "body": "A storage step for Dropbox, OneDrive, Google Drive, SharePoint and Box"
+        },
+        {
+          "body": "Pick the account and folder when the run starts, one folder per language"
+        },
+        {
+          "body": "Publish to YouTube, Instagram or a Facebook Page"
+        },
+        {
+          "body": "Running a template first makes your organization's own copy"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        {
+          "body": "Cosmos: filter runs by **Cancelled** and see why a step stopped"
+        },
+        {
+          "body": "Assets: ticked files stay selected across pages for **Run** and **Move**"
+        },
+        {
+          "body": "Credits: a run's charges show as one row, and low balances turn amber",
+          "link": {
+            "label": "Open Credits",
+            "path": "/settings/credits"
+          }
+        },
+        {
+          "body": "Translate Photo: **Retry analysis** for a failed Pro design analysis"
+        },
+        {
+          "body": "Segment editors: Ctrl/Cmd+Alt+S syncs to TM, Ctrl/Cmd+Alt+F syncs from TM"
+        }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        {
+          "body": "Translate Video: the preview no longer flashes between cards"
+        },
+        {
+          "body": "Translate Video: regenerated dubs are no longer replaced by older audio"
+        },
+        {
+          "body": "Transliteration: no stray spaces after Enter or Tab, and fast typing keeps every word"
+        },
+        {
+          "body": "Assets: renaming a file no longer doubles its extension"
+        },
+        {
+          "body": "Image Creator: a typed message now changes the images you picked"
+        }
+      ]
+    }
+  ]
+}

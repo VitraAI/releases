@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.21",
+  "date": "2026-11-21",
+  "title": "Long texts and XML files translate reliably",
+  "summary": "Long texts no longer time out, HTML inside XML files translates block by block, and Excel exports re-import unchanged.",
+  "tags": ["translation-memory", "playground", "xml", "quality"],
+  "backfill": true,
+  "sections": [
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        { "body": "Playground: HTML inside XML files is translated block by block, one row each" },
+        {
+          "body": "Translation Memory: very long fields in documents are translated instead of rejected"
+        }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        { "body": "Long texts no longer time out during translation and AI quality checks" },
+        { "body": "Playground: XML downloads no longer repeat text or end with stray characters" },
+        { "body": "Playground: AI LQA on XML files scores the right rows" },
+        {
+          "body": "Translation Memory: memory, term base and glossary Excel exports re-import text unchanged"
+        }
+      ]
+    }
+  ]
+}

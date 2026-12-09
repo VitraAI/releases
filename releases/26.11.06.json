@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.11.06",
+  "date": "2026-11-06",
+  "title": "Voice cloning works again when the shared voice pool is full",
+  "summary": "A fix for voice cloning, which was refused with \"The shared voice pool is full\" instead of making room.",
+  "tags": ["voice-clone", "playground", "translate-video"],
+  "backfill": true,
+  "sections": [
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        {
+          "body": "Voice cloning makes room in the shared voice pool instead of refusing"
+        }
+      ]
+    }
+  ]
+}

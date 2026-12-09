@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.12.08",
+  "date": "2026-12-08",
+  "title": "ElevenLabs v4 voices in Translate Video",
+  "summary": "Dub with ElevenLabs v4 voices, including Bengali, Filipino and Telugu, and your emotion and audio settings now reach the speech.",
+  "tags": ["translate-video", "voices", "elevenlabs", "voice-library", "playground"],
+  "backfill": true,
+  "highlights": ["eleven-v4"],
+  "sections": [
+    {
+      "id": "eleven-v4",
+      "area": "translate-video",
+      "kind": "added",
+      "title": "ElevenLabs v4 voices",
+      "note": "Dub with ElevenLabs' newest voice model and find its voices in the Voice Library.",
+      "items": [
+        { "body": "Dub and generate speech with ElevenLabs v4 voices" },
+        { "body": "Filter voices by model: v4, alongside v2 and v3" },
+        { "body": "Native voices for Bengali, Filipino and Telugu" },
+        { "body": "New cloned voices speak on v4 where their language supports it" },
+        { "body": "**Advance Audio Setting** shows only the controls each model supports" }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        {
+          "body": "Translate Video: **Advance Audio Setting** choices now apply to dubbing and generated speech"
+        },
+        { "body": "Translate Video: a line's emotion now reaches its generated speech" },
+        { "body": "Voice Library: previews play again for voices whose samples were missing" },
+        {
+          "body": "Playground: folder summaries name DITA and Tableau files instead of \"undefined\""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/release.schema.json",
+  "schema": 1,
+  "id": "26.12.02",
+  "date": "2026-12-02",
+  "title": "Subtitles that follow each language's rules",
+  "summary": "Translate Video cuts subtitles by each language's limits and shows the cost before generating, and voices filter by ElevenLabs model.",
+  "tags": [
+    "translate-video",
+    "subtitles",
+    "voices",
+    "cosmos",
+    "translation-memory",
+    "projects",
+    "sign-in"
+  ],
+  "backfill": true,
+  "highlights": ["subtitles"],
+  "sections": [
+    {
+      "id": "subtitles",
+      "area": "translate-video",
+      "kind": "added",
+      "title": "Subtitles that follow each language's rules",
+      "note": "Subtitles keep to each language's line length and reading speed, and you see the cost before generating.",
+      "items": [
+        { "body": "Subtitles are cut by each language's line-length and reading-speed limits" },
+        { "body": "The cue list shows each line's length and reading speed against the limits" },
+        {
+          "body": "**Generate Subtitles** asks which cards to cover and shows the credit cost first"
+        },
+        { "body": "Subtitle jobs sync with your translation memory and export to Excel" }
+      ]
+    },
+    {
+      "id": "more",
+      "area": "improvements",
+      "kind": "changed",
+      "title": "More updates",
+      "items": [
+        { "body": "Translate Video: filter ElevenLabs voices by model, v2 or v3" },
+        { "body": "Translate Video: subtitle styles add **No border** and square corners" },
+        { "body": "Cosmos: **View output** shows Markdown and HTML formatted" }
+      ]
+    },
+    {
+      "id": "fixes",
+      "area": "fixes",
+      "kind": "fixed",
+      "title": "Fixes",
+      "items": [
+        { "body": "Sign in with Microsoft opens your own account again, not a new empty one" },
+        {
+          "body": "Translation Memory: Phrase memories stop at once with Phrase's reason instead of waiting"
+        },
+        { "body": "Cosmos: dubbing with stock voices works when no voice is named" },
+        { "body": "Projects: locked controls on **People** give the real reason" },
+        { "body": "Translate Video: preset shadows show in the preview as soon as you pick them" }
+      ]
+    }
+  ]
+}
